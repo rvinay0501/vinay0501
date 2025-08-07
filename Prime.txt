@@ -1,0 +1,22 @@
+using System;
+class Prime
+{
+	static void Main()
+	{
+		int n,i;
+		Console.WriteLine("enter a value");
+		n=Convert.ToInt32(Console.ReadLine());
+		for(i=2;i<n;i++)
+		{
+			if(n!=2 && n%i==0)
+			{
+			Console.WriteLine("not prime");	
+				
+			}	
+		}	
+			
+			else
+			Console.WriteLine("prime");
+		
+	}
+}

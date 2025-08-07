@@ -1,0 +1,11 @@
+using system;
+class add
+{
+static void main()
+{
+int a=1;
+int b=2;
+object c=a+b;
+Console.WriteLine(c);
+}
+}
